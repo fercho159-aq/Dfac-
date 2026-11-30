@@ -241,6 +241,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'cortadora-para-concreto-cipsa-cct12-2-0': [
     '/archivos/fichas-tecnicas/ficha-cortadora-cipsa-cct12-cdmx.pdf',
   ],
+  'regla-vibratoria-felsa-brutus': [
+    '/archivos/fichas-tecnicas/ficha-regla-vibratoria-felsa-brutus-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3059,6 +3062,72 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
                             <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'regla-vibratoria-felsa-brutus' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>regla vibratoria FELSA Brutus</strong> es un equipo diseñado para facilitar el <strong>vibrado, nivelado y alisado de superficies de concreto</strong> durante los trabajos de construcción. Es ideal para la colocación de <strong>firmes, pisos de concreto, pavimentos y calles</strong>, ya que permite distribuir y compactar el concreto de manera uniforme, mejorando la calidad y el acabado de la superficie.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>sistema de vibración</strong> ayuda a eliminar bolsas de aire y favorece la correcta consolidación del concreto.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Por su funcionalidad, resistencia y facilidad de manejo, es una herramienta práctica para profesionales de la construcción que buscan mejorar la eficiencia y calidad en sus trabajos de <strong>pavimentación y acabado de concreto</strong>.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Características destacadas</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li><strong>Doble función:</strong> permite vibrar y alisar el concreto en una sola operación.</li>
+                    <li><strong>Nivelación uniforme:</strong> facilita la distribución y el acabado de superficies de concreto.</li>
+                    <li><strong>Operación manual:</strong> permite controlar el desplazamiento durante el trabajo.</li>
+                    <li><strong>Avance unidireccional:</strong> diseñado para trabajar en un solo sentido de desplazamiento.</li>
+                    <li><strong>Aplicaciones versátiles:</strong> ideal para firmes, pisos, pavimentos y calles de concreto.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones comunes a los 3 modelos</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'FELSA'],
+                          ['Motor', 'Honda GX35 T4'],
+                          ['Combustible', 'Gasolina'],
+                          ['Potencia', '1.6 HP'],
+                          ['Frecuencia de vibración', '9,000 VPM'],
+                          ['Capacidad de vibrado', '15 m³/h'],
+                          ['Fuerza centrífuga', '2,000 N'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Modelos disponibles</h3>
+                  <div className="overflow-x-auto rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <thead>
+                        <tr className="bg-slate-100 border-b border-slate-200">
+                          <th className="p-3 text-left font-semibold text-slate-700">Modelo</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">Longitud del perfil</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">Tipo de perfil</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {[
+                          ['BRUTUS 3L', '3 m', 'L'],
+                          ['BRUTUS 3R', '3 m', 'R'],
+                          ['BRUTUS 4L', '4 m', 'L'],
+                        ].map(([modelo, longitud, perfil], i) => (
+                          <tr key={modelo} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-800">{modelo}</td>
+                            <td className="p-3 text-slate-800">{longitud}</td>
+                            <td className="p-3 text-slate-800">{perfil}</td>
                           </tr>
                         ))}
                       </tbody>
