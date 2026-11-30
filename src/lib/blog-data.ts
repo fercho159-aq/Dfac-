@@ -20,6 +20,74 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "tubo-para-cimbra-sonotubo-columnas-concreto",
+    title: "Tubo para cimbra (Sonotubo): una solución práctica para columnas de concreto",
+    excerpt: "El sonotubo funciona como molde para el colado de columnas circulares de concreto y es una alternativa práctica frente a la cimbra de madera o metal. Conoce sus características, los diámetros disponibles y cómo cotizarlo.",
+    image: "/Image/portada-tubo-para-cimbra-sonotubo-columnas-concreto.png",
+    category: "Cimbra",
+    location: "México",
+    author: "Equipo DFAC",
+    date: "2026-11-29",
+    readTime: "2 min",
+    content: [
+      {
+        heading: "¿Para qué se utiliza el sonotubo?",
+        paragraphs: [
+          "El sonotubo para cimbra es una solución práctica para la construcción de columnas circulares de concreto, ya que permite obtener formas uniformes y facilita el proceso de colado. Está fabricado con cartón laminado en capas, lo que lo convierte en una alternativa funcional frente a los sistemas tradicionales de cimbra de madera o metal.",
+          "Su diseño cilíndrico permite utilizarlo como molde para columnas de concreto u hormigón armado, ayudando a conseguir una geometría definida y un acabado uniforme, de acuerdo con las necesidades de cada proyecto.",
+          "El sonotubo se utiliza principalmente como molde para el colado de columnas circulares de concreto. Es una opción útil en proyectos de construcción que requieren elementos cilíndricos con diferentes dimensiones, tanto en obras estructurales como en aplicaciones arquitectónicas.",
+          "Al utilizar sonotubos, se facilita el proceso de preparación de la cimbra y se cuenta con una solución adaptable a distintos diámetros, dependiendo de las especificaciones de la obra.",
+        ],
+      },
+      {
+        heading: "Características del tubo para cimbra",
+        paragraphs: [
+          "• Material: cartón laminado.",
+          "• Largo estándar: 3 metros.",
+          "• Diámetros disponibles: de 15 a 100 cm.",
+          "• Espesores: de 3.8 mm a 11 mm, dependiendo del diámetro.",
+          "• Uso: molde para columnas circulares de concreto.",
+          "• Precio: a cotizar.",
+        ],
+      },
+      {
+        heading: "Medidas disponibles",
+        paragraphs: [
+          "Contamos con sonotubos de 3 metros de largo en los siguientes diámetros:",
+          "• 15 cm — grosor de 3.8 mm — peso de 2.66 kg.",
+          "• 20 cm — grosor de 3.8 mm — peso de 3.58 kg.",
+          "• 25 cm — grosor de 4.4 mm — peso de 5.60 kg.",
+          "• 30 cm — grosor de 4.4 mm — peso de 6.68 kg.",
+          "• 35 cm — grosor de 5 mm — peso de 9.35 kg.",
+          "• 40 cm — grosor de 5 mm — peso de 10.51 kg.",
+          "• 45 cm — grosor de 5 mm — peso de 15.71 kg.",
+          "• 50 cm — grosor de 5.7 mm — peso de 18.47 kg.",
+          "• 60 cm — grosor de 6.3 mm — peso de 26.37 kg.",
+          "• 70 cm — grosor de 8.2 mm — peso de 36.96 kg.",
+          "• 80 cm — grosor de 8.2 mm — peso de 46.99 kg.",
+          "• 100 cm — grosor de 11 mm — peso de 58.63 kg.",
+          "Todos nuestros sonotubos disponibles cuentan con una longitud de 3 metros.",
+        ],
+      },
+      {
+        heading: "Ventajas del sonotubo para construcción",
+        paragraphs: [
+          "• Permite realizar columnas circulares de concreto.",
+          "• Disponible en diferentes diámetros para adaptarse a cada obra.",
+          "• Facilita el proceso de cimbrado y colado.",
+          "• Ayuda a obtener columnas con una forma uniforme.",
+          "• Es una alternativa práctica frente a las cimbras tradicionales.",
+        ],
+      },
+      {
+        heading: "Cotiza tu sonotubo con DFAC",
+        paragraphs: [
+          "En DFAC contamos con sonotubos de diferentes diámetros y espesores para tus proyectos de construcción. Consulta disponibilidad y solicita una cotización de acuerdo con las medidas que necesitas.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "silleta-clip-pinza-mortero",
     title: "Silleta Clip Pinza Mortero: características, medidas y aplicaciones en la construcción",
     excerpt: "Un separador híbrido que combina base de concreto y clip de polipropileno para recibir y asegurar mallas electrosoldadas. Revisa sus características, alturas disponibles y en qué elementos constructivos se utiliza.",
