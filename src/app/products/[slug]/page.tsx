@@ -229,6 +229,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'motor-6-5-hp': [
     '/archivos/fichas-tecnicas/ficha-motor-mpower-6-5hp-cdmx.pdf',
   ],
+  'motor-15-hp': [
+    '/archivos/fichas-tecnicas/ficha-motor-mpower-15hp-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3043,6 +3046,62 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           ['Flecha', 'Cuñero 3/4"'],
                           ['Peso Neto', '15.5 Kg'],
                           ['Dimensiones', '410 × 380 × 400 mm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'motor-15-hp' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    <strong>Motor a gasolina MPower de 15 HP</strong>, diseñado para proporcionar potencia y rendimiento confiable en equipos de construcción y aplicaciones que requieren fuerza de trabajo. Su configuración <strong>monocilíndrica de 4 tiempos</strong> con tecnología <strong>OHV</strong>, sistema de enfriamiento por aire y arranque manual ofrece una operación práctica, mantenimiento sencillo y gran versatilidad.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Características principales</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Motor monocilíndrico de 4 tiempos.</li>
+                    <li>Tecnología OHV.</li>
+                    <li>Arranque manual retráctil.</li>
+                    <li>Sistema de enfriamiento por aire.</li>
+                    <li>Eje horizontal con cuñero de 1".</li>
+                    <li>Tanque de combustible de 6.5 litros.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Revolvedoras de concreto.</li>
+                    <li>Vibradores de concreto.</li>
+                    <li>Placas vibratorias.</li>
+                    <li>Reglas vibratorias.</li>
+                    <li>Equipos de construcción compatibles.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas – Motor Mpower 15 HP</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'MPower'],
+                          ['Modelo', '190F-B'],
+                          ['Potencia máxima', '15 HP'],
+                          ['Desplazamiento', '420 cc'],
+                          ['Tipo de motor', 'Gasolina, OHV, 4 tiempos'],
+                          ['Configuración', 'Monocilíndrico'],
+                          ['Velocidad del motor', '3,600 RPM'],
+                          ['Diámetro × carrera', '90 × 66 mm'],
+                          ['Relación de compresión', '8.8:1'],
+                          ['Torque máximo', '23.5 N·m / 2,500 RPM'],
+                          ['Sistema de ignición', 'Transistorizado sin contacto'],
+                          ['Sistema de arranque', 'Manual'],
+                          ['Filtro de aire', 'Dual'],
+                          ['Capacidad de combustible', '6.5 L'],
+                          ['Capacidad de aceite', '1.1 L'],
+                          ['Consumo de combustible', '3.1 L/h'],
+                          ['Tipo de flecha', 'Cuñero 1"'],
+                          ['Peso neto', '31 Kg'],
+                          ['Dimensiones', '470 × 435 × 495 mm'],
                         ].map(([label, value], i) => (
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
