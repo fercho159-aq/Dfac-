@@ -232,6 +232,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'motor-15-hp': [
     '/archivos/fichas-tecnicas/ficha-motor-mpower-15hp-cdmx.pdf',
   ],
+  'cortadora-a-gasolina-makita-dpc7331': [
+    '/archivos/fichas-tecnicas/ficha-cortadora-makita-dpc7331-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3046,6 +3049,48 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           ['Flecha', 'Cuñero 3/4"'],
                           ['Peso Neto', '15.5 Kg'],
                           ['Dimensiones', '410 × 380 × 400 mm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'cortadora-a-gasolina-makita-dpc7331' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>cortadora a gasolina Makita DPC7331</strong> está diseñada para realizar <strong>cortes precisos y eficientes</strong> en materiales de construcción como <strong>concreto y asfalto</strong>. Cuenta con un potente motor de <strong>2 tiempos de 73 cc y 4.2 kW de potencia</strong>, que permite alcanzar una profundidad de corte de hasta <strong>122 mm</strong>.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>sistema de filtración de aire</strong> ayuda a proteger el motor contra el polvo y la suciedad, mientras que su diseño ergonómico facilita el manejo durante las jornadas de trabajo. Es una herramienta ideal para <strong>trabajos de construcción, obra civil y mantenimiento de superficies</strong>.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Características principales</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Motor de gasolina de 2 tiempos.</li>
+                    <li>Potencia de 4.2 kW (5.7 HP).</li>
+                    <li>Cilindrada de 73 cc.</li>
+                    <li>Disco de 14 pulgadas (350 mm).</li>
+                    <li>Profundidad máxima de corte de 122 mm.</li>
+                    <li>Sistema de filtración de aire para mayor protección del motor.</li>
+                    <li>Diseño ergonómico para facilitar su manejo.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas – Makita DPC7331</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Diámetro de disco', '350 mm (14")'],
+                          ['Desplazamiento', '73 cc'],
+                          ['Profundidad máx. de corte', '122 mm (4-13/16")'],
+                          ['Velocidad de carga', '4,300 rpm'],
+                          ['Vel. circunferencial', '80 m/s'],
+                          ['Poder del motor', '4.2 kW / 5.7 HP'],
+                          ['Tanque de combustible', '1.1 L'],
+                          ['Longitud total', '800 mm (31-1/2")'],
+                          ['Peso neto', '9.7 kg (21.4 lbs)'],
                         ].map(([label, value], i) => (
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
