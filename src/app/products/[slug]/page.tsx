@@ -235,6 +235,12 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'cortadora-a-gasolina-makita-dpc7331': [
     '/archivos/fichas-tecnicas/ficha-cortadora-makita-dpc7331-cdmx.pdf',
   ],
+  'cortadora-de-piso-felsa-commander': [
+    '/archivos/fichas-tecnicas/ficha-cortadora-felsa-commander-cdmx.pdf',
+  ],
+  'cortadora-para-concreto-cipsa-cct12-2-0': [
+    '/archivos/fichas-tecnicas/ficha-cortadora-cipsa-cct12-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3049,6 +3055,114 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           ['Flecha', 'Cuñero 3/4"'],
                           ['Peso Neto', '15.5 Kg'],
                           ['Dimensiones', '410 × 380 × 400 mm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'cortadora-de-piso-felsa-commander' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>cortadora de piso FELSA Commander</strong> está diseñada para realizar <strong>cortes precisos en superficies de concreto y asfalto</strong>. Cuenta con motor de 4 tiempos con opción <strong>Honda de 13 HP</strong> o <strong>Kohler de 14 HP</strong>, ambos equipados con <strong>filtro ciclónico</strong> para una mejor protección del motor.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>estructura de acero</strong> ofrece resistencia y estabilidad durante la operación. Incorpora un <strong>sistema de riego doble</strong> que mantiene refrigeradas ambas caras del disco, así como <strong>manubrio ajustable</strong> para brindar mayor comodidad y reducir la fatiga del operador.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Es ideal para trabajos de <strong>obra civil, apertura de zanjas, instalaciones subterráneas y corte de juntas en pisos industriales</strong>.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Juntas en pisos industriales</li>
+                    <li>Segmentación de concreto</li>
+                    <li>Redes de agua potable</li>
+                    <li>Alcantarillado</li>
+                    <li>Redes de gas natural</li>
+                    <li>Fibra óptica y canalización</li>
+                    <li>Redes telefónicas</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones – Modelo Honda 13 HP (FC13H)</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Modelo', 'Commander'],
+                          ['Motor', 'Honda 13 HP con filtro ciclónico'],
+                          ['Tanque de agua', '25 L'],
+                          ['Profundidad máxima de corte', '15.5 cm'],
+                          ['Dimensiones de disco', '12", 14" y 16"'],
+                          ['Botón paro de emergencia', 'Encendido y apagado'],
+                          ['Dimensiones', '125 × 55 × 100 cm'],
+                          ['Peso', '125 kg'],
+                          ['Código', 'FC13H'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones – Modelo Kohler 14 HP</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Motor a gasolina', 'Kohler 14 HP'],
+                          ['Peso con motor', '120 – 145 kg'],
+                          ['Diámetro máximo del disco', '18"'],
+                          ['Profundidad máxima de corte', '170 mm'],
+                          ['Tanque de agua', '40 L'],
+                          ['Base ruedas delanteras', '392 mm'],
+                          ['Base ruedas traseras', '342 mm'],
+                          ['Altura máxima', '1,133.4 mm'],
+                          ['Ancho máximo', '623 mm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'cortadora-para-concreto-cipsa-cct12-2-0' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>cortadora para concreto CIPSA CCT12-2.0</strong> es un equipo diseñado para realizar <strong>cortes precisos y profundos</strong> en superficies de concreto y asfalto, ofreciendo un excelente desempeño en trabajos de construcción, mantenimiento y reparación de pavimentos. Su diseño robusto y funcional permite trabajar con eficiencia en diferentes aplicaciones, como la elaboración de <strong>juntas de expansión, mantenimiento de carreteras, instalación de tuberías, rehabilitación de pisos y cortes en superficies de concreto</strong>.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Cuenta con capacidad para utilizar <strong>discos de corte de hasta 20 pulgadas</strong> y alcanzar una <strong>profundidad máxima de 190 mm</strong>, lo que permite realizar cortes de gran profundidad con precisión y estabilidad. Su <strong>motor a gasolina</strong> proporciona la potencia necesaria para afrontar las exigencias del trabajo en obra.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Integra un <strong>tanque de agua de 28 litros</strong> que permite suministrar agua al disco durante la operación, favoreciendo el control del polvo y la refrigeración durante el corte. Además, incorpora un <strong>lector de profundidad</strong> para regular y supervisar el corte, <strong>manubrio ajustable con sistema antivibración</strong> y <strong>botón de paro de emergencia</strong>, características que contribuyen a una operación más cómoda, segura y controlada.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su estructura reforzada, <strong>sistema de desplazamiento mediante ruedas de hule</strong> y <strong>accionamiento mecánico mediante retráctil</strong> hacen de la CCT12-2.0 una solución práctica y confiable para profesionales que requieren precisión, resistencia y rendimiento en sus trabajos de corte.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas – CIPSA CCT12-2.0</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'CIPSA'],
+                          ['Modelo', 'CCT12-2.0'],
+                          ['Motor', 'Gasolina'],
+                          ['Diámetro máximo de disco', '20"'],
+                          ['Profundidad máxima de corte', '190 mm'],
+                          ['Tanque de agua', '28 L'],
+                          ['Lector de profundidad', 'Sí'],
+                          ['Manubrio', 'Ajustable con sistema antivibración'],
+                          ['Botón paro de emergencia', 'Sí'],
+                          ['Ruedas', 'Hule'],
+                          ['Encendido', 'Mecánico retráctil'],
                         ].map(([label, value], i) => (
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
