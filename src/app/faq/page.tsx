@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
   title: 'Preguntas Frecuentes',
-  description: 'Respuestas sobre productos para cimbra, entregas, formas de pago, certificaciones y pedidos al mayoreo. DFAC — accesorios para cimbra en CDMX.',
+  description: 'Dudas sobre productos de cimbra, entregas en CDMX, pagos, certificaciones y pedidos al mayoreo. Respuestas rápidas de DFAC.',
 };
 import { Mail, Phone } from "lucide-react";
 import { WhatsAppIcon } from '@/components/icons/whatsapp-icon';

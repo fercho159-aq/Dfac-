@@ -8,12 +8,12 @@ import Script from 'next/script';
 import { FloatingActionButtons } from '@/components/floating-action-buttons';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://cimbrayaccesorios.com.mx'),
+  metadataBase: new URL('https://www.cimbrayaccesoriosdfac.com.mx'),
   title: {
-    default: 'DFAC - Accesorios para Cimbra | Venta en CDMX con Entrega en 24h',
-    template: '%s | DFAC Accesorios para Cimbra',
+    default: 'DFAC | Accesorios para Cimbra CDMX, Entrega 24h',
+    template: '%s | DFAC CDMX',
   },
-  description: 'Venta de accesorios para cimbra, andamios, puntales, silletas, cuñas y productos para concreto en CDMX y Zona Metropolitana. Entrega en 24 horas.',
+  description: 'Accesorios para cimbra en CDMX y Zona Metro: puntales, silletas, cuñas, moños, vibradores. Entrega en obra en 24h. Cotiza en línea.',
   keywords: ['cimbra', 'andamios', 'construccion', 'accesorios para cimbra', 'apuntalamiento', 'puntales', 'silletas', 'CDMX'],
   verification: {
     google: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_MX',
     siteName: 'DFAC - Accesorios para Cimbra',
-    description: 'Venta de accesorios para cimbra, andamios, puntales, silletas y productos para concreto en CDMX. Entrega en 24 horas.',
+    description: 'Accesorios para cimbra en CDMX: puntales, silletas, cuñas, vibradores. Entrega en obra en 24h.',
   },
 };
 

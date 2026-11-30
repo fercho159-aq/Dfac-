@@ -4,8 +4,8 @@ import { Button } from '@/components/ui/button';
 import { Play, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Videos Explicativos — DFAC Accesorios para Cimbra',
-  description: 'Videos explicativos de nuestros productos: puntales, silletas, moños para cimbra, vibradores, malacate y más. Aprende sobre el uso y características de cada producto.',
+  title: 'Videos',
+  description: 'Videos explicativos de puntales, silletas, moños, vibradores y malacate. Aprende usos y características de cada producto DFAC.',
 };
 
 const videoCategories = [

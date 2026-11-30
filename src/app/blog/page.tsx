@@ -7,9 +7,9 @@ import { ArrowRight, CalendarDays, Clock, MapPin } from 'lucide-react';
 import { blogPosts, formatBlogDate } from '@/lib/blog-data';
 
 export const metadata: Metadata = {
-  title: 'Blog | DFAC - Accesorios para Cimbra',
+  title: 'Blog',
   description:
-    'Consejos, guías y novedades sobre cimbra, andamios, apuntalamiento y productos para concreto en la Ciudad de México y la Zona Metropolitana.',
+    'Guías técnicas y consejos sobre cimbra, puntales, andamios y concreto en CDMX. Novedades del sector y aprendizajes de obra.',
   keywords: ['blog', 'cimbra', 'andamios', 'construccion', 'concreto', 'CDMX'],
 };
 

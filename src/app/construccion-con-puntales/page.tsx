@@ -11,9 +11,9 @@ const TEL = '5525989751';
 const TEL_DISPLAY = '55 2598 9751';
 
 export const metadata: Metadata = {
-  title: 'Construcción con Puntales | DFAC Accesorios para Cimbra',
+  title: 'Puntales para Construcción',
   description:
-    'Puntales metálicos certificados para construcción: telescópicos, reforzados y extra fuertes. Diferentes capacidades de carga y altura. Asesoría y cotización inmediata.',
+    'Puntales metálicos certificados UNE-EN 1065 para obra en CDMX: telescópicos, reforzados y extra fuertes. Tabla de cargas y cotización inmediata.',
 };
 
 const beneficios = [
