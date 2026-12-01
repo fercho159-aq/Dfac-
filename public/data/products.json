@@ -19281,5 +19281,145 @@
       "multiple_of": 1
     },
     "extensions": {}
+  },
+  {
+    "id": 100500,
+    "name": "ALLANADORA MPOWER JC436",
+    "slug": "allanadora-mpower-jc436",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://www.cimbrayaccesoriosdfac.com.mx/products/allanadora-mpower-jc436",
+    "sku": "JC436",
+    "short_description": "<p>Allanadora Mpower JC436 de 36\" (914.4 mm) para alisado de pisos de concreto. 4 aspas americanas, 60-100 RPM, operacion manual, compatible con motor Mpower 5.5 HP.</p>",
+    "description": "<p>ALLANADORA MPOWER JC436 - equipo profesional para acabado de concreto.</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "0",
+      "regular_price": "0",
+      "sale_price": "0",
+      "price_range": null,
+      "currency_code": "MXN",
+      "currency_symbol": "$",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ".",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "$",
+      "currency_suffix": ""
+    },
+    "price_html": "Solicitar informacion",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 95001,
+        "src": "/Image/dfac-cimbra-septiembre/allanadora-mpower-jc436-1.png",
+        "name": "ALLANADORA MPOWER JC436 - vista 1",
+        "alt": "ALLANADORA MPOWER JC436 vista 1"
+      },
+      {
+        "id": 95002,
+        "src": "/Image/dfac-cimbra-septiembre/allanadora-mpower-jc436-2.png",
+        "name": "ALLANADORA MPOWER JC436 - vista 2",
+        "alt": "ALLANADORA MPOWER JC436 vista 2"
+      }
+    ],
+    "categories": [
+      {
+        "id": 45,
+        "name": "MAQUINARIA LIGERA",
+        "slug": "maquinaria-ligera",
+        "link": "https://www.cimbrayaccesoriosdfac.com.mx/categoria-producto/maquinaria-ligera/"
+      }
+    ],
+    "tags": [],
+    "attributes": [],
+    "variations": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "En existencias",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "add_to_cart": {
+      "text": "Ver detalles",
+      "description": "Elige las opciones para \"ALLANADORA MPOWER JC436\"",
+      "url": "https://www.cimbrayaccesoriosdfac.com.mx/products/allanadora-mpower-jc436",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "extensions": {}
+  },
+  {
+    "id": 100600,
+    "name": "REGLA VIBRATORIA MODULAR 6 MTS",
+    "slug": "regla-vibratoria-modular-6mts",
+    "parent": 0,
+    "type": "simple",
+    "variation": "",
+    "permalink": "https://www.cimbrayaccesoriosdfac.com.mx/products/regla-vibratoria-modular-6mts",
+    "sku": "SC-REVB-21",
+    "short_description": "<p>Regla vibratoria modular MACON SC-REVB-21, 6 metros, modulos de 2 m, motor Mpower 9 HP. Vibrado y nivelacion de concreto en superficies amplias.</p>",
+    "description": "<p>REGLA VIBRATORIA MODULAR 6 MTS - equipo profesional para acabado de concreto.</p>",
+    "on_sale": false,
+    "prices": {
+      "price": "0",
+      "regular_price": "0",
+      "sale_price": "0",
+      "price_range": null,
+      "currency_code": "MXN",
+      "currency_symbol": "$",
+      "currency_minor_unit": 2,
+      "currency_decimal_separator": ".",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "$",
+      "currency_suffix": ""
+    },
+    "price_html": "Solicitar informacion",
+    "average_rating": "0",
+    "review_count": 0,
+    "images": [
+      {
+        "id": 96001,
+        "src": "/Image/dfac-cimbra-septiembre/regla-vibratoria-modular-6mts-1.png",
+        "name": "REGLA VIBRATORIA MODULAR 6 MTS - vista 1",
+        "alt": "REGLA VIBRATORIA MODULAR 6 MTS vista 1"
+      }
+    ],
+    "categories": [
+      {
+        "id": 45,
+        "name": "MAQUINARIA LIGERA",
+        "slug": "maquinaria-ligera",
+        "link": "https://www.cimbrayaccesoriosdfac.com.mx/categoria-producto/maquinaria-ligera/"
+      }
+    ],
+    "tags": [],
+    "attributes": [],
+    "variations": [],
+    "has_options": false,
+    "is_purchasable": true,
+    "is_in_stock": true,
+    "is_on_backorder": false,
+    "low_stock_remaining": null,
+    "stock_availability": {
+      "text": "En existencias",
+      "class": "in-stock"
+    },
+    "sold_individually": false,
+    "add_to_cart": {
+      "text": "Ver detalles",
+      "description": "Elige las opciones para \"REGLA VIBRATORIA MODULAR 6 MTS\"",
+      "url": "https://www.cimbrayaccesoriosdfac.com.mx/products/regla-vibratoria-modular-6mts",
+      "minimum": 1,
+      "maximum": 9999,
+      "multiple_of": 1
+    },
+    "extensions": {}
   }
 ]

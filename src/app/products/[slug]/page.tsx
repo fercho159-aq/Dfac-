@@ -247,6 +247,12 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'allanadora-de-concreto-marshalltown': [
     '/archivos/fichas-tecnicas/ficha-allanadora-marshalltown-cdmx.pdf',
   ],
+  'allanadora-mpower-jc436': [
+    '/archivos/fichas-tecnicas/ficha-allanadora-mpower-jc436-cdmx.pdf',
+  ],
+  'regla-vibratoria-modular-6mts': [
+    '/archivos/fichas-tecnicas/ficha-regla-vibratoria-modular-6mts-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3235,6 +3241,101 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           ['Botón paro de emergencia', 'Sí'],
                           ['Ruedas', 'Hule'],
                           ['Encendido', 'Mecánico retráctil'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'allanadora-mpower-jc436' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>Allanadora MPOWER JC436</strong> de 36 pulgadas es un equipo diseñado para realizar trabajos de <strong>alisado y acabado superficial en pisos de concreto</strong>, proporcionando superficies uniformes, lisas y de excelente calidad en menor tiempo.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>diseño de operación manual</strong> permite un manejo práctico y un control preciso durante el proceso de acabado. Está equipada con <strong>cuatro aspas de acero</strong> y un sistema de rotación que facilita la distribución uniforme del trabajo sobre la superficie, ayudando a obtener resultados profesionales.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Es ideal para proyectos de <strong>construcción industrial, comercial y residencial</strong>, especialmente en losas, firmes y pisos de concreto que requieren un acabado uniforme y de alta calidad.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Gracias a su <strong>estructura resistente, dimensiones compactas y facilidad de maniobra</strong>, la MPOWER JC436 es una excelente alternativa para optimizar los tiempos de trabajo y mejorar la eficiencia en obra.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Características principales</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Diámetro de trabajo de 36 pulgadas (914.4 mm).</li>
+                    <li>Sistema de operación manual.</li>
+                    <li>Equipada con cuatro aspas de allanado.</li>
+                    <li>Velocidad de trabajo de 60 a 100 RPM.</li>
+                    <li>Aspas estándar tipo americano.</li>
+                    <li>Diseño compacto para facilitar su manejo.</li>
+                    <li>Estructura resistente para trabajos de construcción.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'MPOWER'],
+                          ['Modelo', 'JC436'],
+                          ['Diámetro de trabajo', '914.4 mm (36")'],
+                          ['Número de aspas', '4'],
+                          ['Tipo de aspas', 'Estándar americanas'],
+                          ['Velocidad de allanado', '60–100 RPM'],
+                          ['Filtro de aire', 'Tipo semiseco'],
+                          ['Peso', '56.5 kg'],
+                          ['Dimensiones de empaque', '980 × 980 × 340 mm'],
+                          ['Preparación de motor', 'Compatible con motor MPOWER de 5.5 HP'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'regla-vibratoria-modular-6mts' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>regla vibratoria modular de 6 metros</strong> es un equipo diseñado para facilitar el <strong>vibrado y nivelación de concreto</strong> en superficies amplias, proporcionando un acabado uniforme y profesional en trabajos de construcción.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>estructura modular</strong> permite trabajar en grandes extensiones de concreto, mientras que su <strong>sistema de vibración</strong> contribuye a distribuir y compactar el material durante el proceso de enrasado. Es una excelente opción para proyectos que requieren eficiencia, precisión y calidad en el acabado de losas y pavimentos de concreto.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Pavimentación de calles y carreteras</li>
+                    <li>Colado de losas de concreto</li>
+                    <li>Pisos industriales</li>
+                    <li>Estacionamientos</li>
+                    <li>Plataformas y superficies amplias de concreto</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Ventajas</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Diseño modular para facilitar el montaje y transporte</li>
+                    <li>Permite trabajar en superficies extensas</li>
+                    <li>Ayuda a mejorar la uniformidad del concreto</li>
+                    <li>Ideal para trabajos de construcción y pavimentación</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'MACON'],
+                          ['Modelo', 'SC-REVB-21'],
+                          ['Tipo de equipo', 'Regla vibratoria modular'],
+                          ['Longitud de trabajo', '6 metros'],
+                          ['Motor', 'Mpower'],
+                          ['Potencia del motor', '9 HP'],
+                          ['Configuración', 'Módulos de 2 metros'],
+                          ['Aplicación', 'Vibrado y nivelación de concreto'],
                         ].map(([label, value], i) => (
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
