@@ -244,6 +244,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'regla-vibratoria-felsa-brutus': [
     '/archivos/fichas-tecnicas/ficha-regla-vibratoria-felsa-brutus-cdmx.pdf',
   ],
+  'allanadora-de-concreto-marshalltown': [
+    '/archivos/fichas-tecnicas/ficha-allanadora-marshalltown-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3236,6 +3239,55 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
                             <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'allanadora-de-concreto-marshalltown' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>allanadora de concreto MARSHALLTOWN</strong> está diseñada para optimizar los trabajos de <strong>nivelación, alisado y acabado de superficies de concreto</strong>, proporcionando resultados uniformes, planos y de apariencia profesional. Su funcionamiento permite agilizar el proceso de acabado, reducir el esfuerzo operativo y mejorar la eficiencia en obra.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Cuenta con un <strong>sistema de cuatro aspas</strong> que facilita el trabajo sobre superficies amplias, una <strong>caja de engranajes de alto rendimiento</strong> que optimiza la transmisión de torque y un <strong>sistema de embrague centrífugo</strong> que permite un arranque suave y cambios de velocidad eficientes.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su diseño incorpora una <strong>estructura de protección</strong>, <strong>interruptor de seguridad</strong> y <strong>ganchos de elevación</strong> que facilitan su manipulación y transporte. Además, dispone de una <strong>puerta de servicio</strong> que permite acceder a los componentes inferiores para simplificar las labores de mantenimiento.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    <strong>Ideal para:</strong> trabajos de acabado de pisos y losas de concreto en proyectos de construcción residencial, comercial e industrial.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Modelos disponibles y especificaciones</h3>
+                  <div className="overflow-x-auto rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <thead>
+                        <tr className="bg-slate-100 border-b border-slate-200">
+                          <th className="p-3 text-left font-semibold text-slate-700">Especificación</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">M365</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">M369</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">M4611</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {[
+                          ['Marca', 'Marshalltown', 'Marshalltown', 'Marshalltown'],
+                          ['Tipo', 'Allanadora', 'Allanadora', 'Allanadora'],
+                          ['Diámetro de trabajo', '36" (914 mm)', '36" (914 mm)', '46" (1168 mm)'],
+                          ['Motor', '160–260 cc', '270–390 cc', '390–450 cc'],
+                          ['Potencia de referencia', '5 HP', 'Según motor instalado', '14 HP'],
+                          ['Número de aspas', '4', '4', '4'],
+                          ['Velocidad del rotor', '50–130 RPM', '50–130 RPM', '50–130 RPM'],
+                          ['Sistema de embrague', 'Centrífugo', 'Centrífugo', 'Centrífugo'],
+                          ['Ajuste de aspas', 'Manual por perilla', 'Manual por perilla', 'Manual por perilla'],
+                          ['Peso aproximado', '99 kg', '117 kg', '131 kg'],
+                        ].map(([label, m365, m369, m4611], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{m365}</td>
+                            <td className="p-3 text-slate-800">{m369}</td>
+                            <td className="p-3 text-slate-800">{m4611}</td>
                           </tr>
                         ))}
                       </tbody>
