@@ -98,7 +98,7 @@ export function Flipbook({ pdfUrl }: FlipbookProps) {
   const bookHeight = bookWidth * 1.414;
 
   return (
-    <div className="w-full flex flex-col items-center space-y-4">
+    <div className="w-full flex flex-col items-center pb-8">
       <div ref={containerRef} className="w-full max-w-5xl md:aspect-[2/1.414] relative">
         {isLoading && (
           <div className="absolute inset-0 flex flex-col justify-center items-center bg-card rounded-lg shadow-lg z-10">
@@ -161,7 +161,7 @@ export function Flipbook({ pdfUrl }: FlipbookProps) {
       </div>
       
       {!isLoading && numPages && (
-        <div className="flex items-center justify-center space-x-4">
+        <div className="relative z-20 flex items-center justify-center space-x-4 pt-8 md:pt-12 bg-card">
           <Button variant="outline" size="icon" onClick={goToPrevPage} disabled={currentPage === 0}>
             <ChevronLeft className="h-4 w-4" />
           </Button>
