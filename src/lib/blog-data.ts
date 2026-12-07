@@ -20,6 +20,52 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "chicote-vibrador-concreto-enar-6-metros",
+    title: "Chicote para Vibrador de Concreto ENAR de 6 Metros",
+    excerpt: "Accesorio flexible que transmite la vibración desde la unidad motriz hasta el cabezal vibrador. Con 6 metros de alcance, facilita el vibrado del concreto en cimentaciones, columnas, trabes, losas y muros. Conoce sus características y cotiza con DFAC.",
+    image: "/Image/portada-chicote-vibrador-concreto-enar-6-metros.png",
+    category: "Accesorios",
+    location: "México",
+    author: "Equipo DFAC",
+    date: "2026-12-06",
+    readTime: "1 min",
+    content: [
+      {
+        heading: "Características del Chicote ENAR",
+        paragraphs: [
+          "El chicote para vibrador de concreto ENAR de 6 metros es un accesorio diseñado para transmitir la vibración desde la unidad motriz hasta el cabezal vibrador, permitiendo realizar una compactación eficiente del concreto durante los trabajos de construcción.",
+          "Su diseño flexible facilita el manejo y desplazamiento en obra, proporcionando un alcance de 6 metros para trabajar en diferentes áreas y elementos estructurales. Su funcionamiento ayuda a eliminar las burbujas de aire atrapadas en la mezcla, favoreciendo una mayor densidad, uniformidad y resistencia del concreto.",
+          "Es una herramienta ideal para trabajos de cimentación, columnas, trabes, losas, muros y diversas aplicaciones dentro de la industria de la construcción.",
+          "• Marca: ENAR.",
+          "• Longitud: 6 metros.",
+          "• Tipo: Chicote o manguera flexible para vibrador de concreto.",
+          "• Función: Transmitir la vibración de la unidad motriz al cabezal vibrador.",
+          "• Aplicación: Compactación y vibrado de concreto en obra.",
+        ],
+      },
+      {
+        heading: "Aplicaciones y beneficios",
+        paragraphs: [
+          "Ideal para diferentes trabajos de construcción que requieren una adecuada compactación del concreto, como:",
+          "• Cimentaciones y zapatas.",
+          "• Columnas y trabes.",
+          "• Losas de concreto.",
+          "• Muros y elementos estructurales.",
+          "• Trabajos generales de construcción.",
+          "Su longitud de 6 metros permite mayor alcance y movilidad durante las labores de vibrado, facilitando el trabajo en diferentes zonas de la obra.",
+        ],
+      },
+      {
+        heading: "Cotiza tu Chicote para Vibrador ENAR",
+        paragraphs: [
+          "En DFAC encontrarás accesorios y soluciones para construcción que contribuyen a mejorar la eficiencia de tus proyectos.",
+          "Solicita información sobre el chicote para vibrador ENAR de 6 metros y consulta disponibilidad y precio con nuestro equipo.",
+          "¡Contáctanos y cotiza hoy mismo!",
+        ],
+      },
+    ],
+  },
+  {
     slug: "tubo-para-cimbra-sonotubo-columnas-concreto",
     title: "Tubo para cimbra (Sonotubo): una solución práctica para columnas de concreto",
     excerpt: "El sonotubo funciona como molde para el colado de columnas circulares de concreto y es una alternativa práctica frente a la cimbra de madera o metal. Conoce sus características, los diámetros disponibles y cómo cotizarlo.",
