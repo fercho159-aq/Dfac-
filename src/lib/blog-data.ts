@@ -20,6 +20,62 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "vibrador-externo-ar26-wacker-neuson",
+    title: "Vibrador Externo AR26: potencia, rendimiento y eficiencia para tus proyectos de construcción",
+    excerpt: "Un equipo pensado para el llenado, la compactación, el transporte y el tamizado de materiales a granel. Revisa sus discos de masa excéntrica ajustables, su motor de régimen estable y por qué no requiere mantenimiento periódico.",
+    image: "/Image/portada-vibrador-externo-ar26-wacker-neuson.png",
+    category: "Equipos",
+    location: "México",
+    author: "Equipo DFAC",
+    date: "2026-12-13",
+    readTime: "2 min",
+    content: [
+      {
+        heading: "Motor asíncrono de régimen estable",
+        paragraphs: [
+          "En los trabajos de construcción, contar con equipos que garanticen una compactación eficiente y un rendimiento constante es fundamental. Por ello, el Vibrador Externo AR26 de Wacker Neuson es una excelente solución para optimizar los procesos de llenado, compactación, transporte y tamizado de materiales a granel.",
+          "Diseñado para ofrecer un funcionamiento continuo y confiable, este equipo facilita el movimiento del material y ayuda a evitar la formación de aglomeraciones, permitiendo obtener resultados eficientes en cada aplicación.",
+          "El AR26 cuenta con un potente motor eléctrico que mantiene un número de revoluciones estable, proporcionando un funcionamiento confiable y un alto rendimiento durante jornadas de trabajo continuo.",
+        ],
+      },
+      {
+        heading: "Discos de masa excéntrica ajustables",
+        paragraphs: [
+          "Una de sus principales ventajas es la posibilidad de regular la fuerza centrífuga. Sus discos de masa excéntrica pueden ajustarse mediante una llave, permitiendo aumentar o disminuir la vibración según las necesidades del proyecto.",
+          "Esto facilita su adaptación a diferentes aplicaciones, especialmente en trabajos de encofrado y hormigón.",
+        ],
+      },
+      {
+        heading: "Libre de mantenimiento",
+        paragraphs: [
+          "El vibrador externo AR26 está equipado con cojinetes lubricados de por vida, por lo que no requiere mantenimiento periódico. Esta característica permite reducir las tareas de servicio y mantener el equipo listo para trabajar.",
+        ],
+      },
+      {
+        heading: "Una gama de soluciones para cada proyecto",
+        paragraphs: [
+          "Los vibradores externos de Wacker Neuson están disponibles en diferentes tensiones y frecuencias, lo que permite encontrar una alternativa adecuada para las necesidades de cada aplicación.",
+        ],
+      },
+      {
+        heading: "Características técnicas del Vibrador Externo AR26",
+        paragraphs: [
+          "• Marca: Wacker Neuson.",
+          "• Serie: 2.",
+          "• Tipo de fijación: 6.",
+          "• Velocidad: 3,600 revoluciones por minuto (dato por confirmar).",
+          "• Alimentación: 230 voltios.",
+        ],
+      },
+      {
+        heading: "Equipa tus proyectos con soluciones de calidad",
+        paragraphs: [
+          "En DFAC Accesorios para Cimbra sabemos que elegir el equipo adecuado es clave para obtener mejores resultados en obra. El vibrador externo AR26 destaca por su rendimiento, facilidad de ajuste y funcionamiento continuo, convirtiéndose en una alternativa eficiente para los trabajos de construcción.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "chicote-vibrador-concreto-enar-6-metros",
     title: "Chicote para Vibrador de Concreto ENAR de 6 Metros",
     excerpt: "Accesorio flexible que transmite la vibración desde la unidad motriz hasta el cabezal vibrador. Con 6 metros de alcance, facilita el vibrado del concreto en cimentaciones, columnas, trabes, losas y muros. Conoce sus características y cotiza con DFAC.",
