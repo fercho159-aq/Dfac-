@@ -20,6 +20,61 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "vibrador-para-concreto-a-gasolina-cipsa",
+    title: "Vibrador para concreto a gasolina CIPSA: potencia y eficiencia para la compactación de concreto",
+    excerpt: "Compactar correctamente el concreto fresco marca la diferencia en la resistencia y el acabado de una estructura. Te contamos cómo funciona el vibrador a gasolina CIPSA, sus características principales y en qué trabajos de obra puedes utilizarlo.",
+    image: "/Image/portada-vibrador-para-concreto-a-gasolina-cipsa.png",
+    category: "Equipos",
+    location: "México",
+    author: "Equipo DFAC",
+    date: "2026-12-20",
+    readTime: "2 min",
+    content: [
+      {
+        heading: "¿Por qué utilizar un vibrador para concreto a gasolina CIPSA?",
+        paragraphs: [
+          "En los proyectos de construcción, lograr una correcta compactación del concreto es fundamental para obtener estructuras resistentes, uniformes y de calidad. Para ello, contar con el equipo adecuado hace una gran diferencia. El vibrador para concreto a gasolina CIPSA es una excelente alternativa para realizar trabajos de vibrado de manera práctica y eficiente en diferentes aplicaciones de obra.",
+          "Este equipo está diseñado para transmitir vibraciones al concreto fresco, ayudando a liberar las burbujas de aire y reducir los espacios vacíos que pueden afectar la resistencia y el acabado de las estructuras.",
+          "El vibrador de concreto CIPSA destaca por su funcionamiento con motor a gasolina, lo que proporciona autonomía durante las jornadas de trabajo y permite utilizarlo en diferentes áreas de construcción.",
+          "Además, incorpora un sistema de arranque retráctil que facilita su puesta en marcha y cuenta con una estructura compacta y protectora que favorece su manejo y traslado dentro de la obra.",
+          "Es una solución práctica para trabajos que requieren una adecuada consolidación del concreto fresco.",
+        ],
+      },
+      {
+        heading: "Características principales del vibrador CIPSA",
+        paragraphs: [
+          "Entre sus principales características se encuentran:",
+          "• Motor a gasolina: proporciona autonomía para trabajar en diferentes zonas de construcción.",
+          "• Arranque retráctil: facilita el encendido del equipo.",
+          "• Diseño compacto: permite un manejo y traslado más práctico.",
+          "• Estructura protectora: contribuye a proteger el equipo durante su uso.",
+          "• Compatibilidad: diseñado para trabajar con chicotes para vibradores CIPSA.",
+        ],
+      },
+      {
+        heading: "¿En qué trabajos se puede utilizar?",
+        paragraphs: [
+          "El vibrador para concreto a gasolina CIPSA es adecuado para distintas aplicaciones dentro del sector de la construcción, especialmente en trabajos donde se necesita compactar concreto fresco.",
+          "Algunos de sus principales usos son:",
+          "• Cimentaciones de concreto armado: ayuda a conseguir una mejor consolidación del concreto.",
+          "• Losas y firmes: favorece una distribución uniforme del material.",
+          "• Columnas y trabes: facilita la compactación en elementos estructurales.",
+          "• Muros de concreto: contribuye a reducir vacíos durante el colado.",
+          "• Muros prefabricados: permite realizar trabajos de vibrado en procesos de fabricación.",
+          "• Elementos estructurales: es una alternativa para diferentes aplicaciones de concreto.",
+        ],
+      },
+      {
+        heading: "Encuentra tu vibrador para concreto CIPSA en DFAC",
+        paragraphs: [
+          "En DFAC contamos con soluciones y accesorios para los profesionales de la construcción que buscan equipos prácticos para sus proyectos.",
+          "Si necesitas un vibrador para concreto a gasolina CIPSA, solicita información sobre disponibilidad, accesorios compatibles y precio. Nuestro equipo puede ayudarte a encontrar la alternativa adecuada para las necesidades de tu obra.",
+          "¡Cotiza tu equipo con DFAC y equipa tu proyecto con soluciones para la construcción!",
+        ],
+      },
+    ],
+  },
+  {
     slug: "vibrador-externo-ar26-wacker-neuson",
     title: "Vibrador Externo AR26: potencia, rendimiento y eficiencia para tus proyectos de construcción",
     excerpt: "Un equipo pensado para el llenado, la compactación, el transporte y el tamizado de materiales a granel. Revisa sus discos de masa excéntrica ajustables, su motor de régimen estable y por qué no requiere mantenimiento periódico.",
