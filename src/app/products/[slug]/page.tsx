@@ -259,6 +259,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'bacha-para-concreto-felsa': [
     '/archivos/fichas-tecnicas/ficha-bacha-para-concreto-felsa-cdmx.pdf',
   ],
+  'bailarina': [
+    '/archivos/fichas-tecnicas/ficha-bailarina-compactadora-adir-9179-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3796,6 +3799,70 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                             <td className="p-3 text-slate-800 align-top">{fb750}</td>
                             <td className="p-3 text-slate-800 align-top">{fb1000}</td>
                             <td className="p-3 text-slate-800 align-top">{fb1500}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'bailarina' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>bailarina compactadora ADIR 9179</strong> es un equipo de construcción diseñado para <strong>compactar suelos</strong> mediante un sistema de impacto vertical. Cuenta con un <strong>motor a gasolina Honda de 6.5 HP</strong> que proporciona la potencia necesaria para realizar trabajos de compactación en terrenos cohesivos y semicohesivos.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>diseño compacto</strong> permite trabajar en espacios reducidos, como zanjas, cimentaciones, excavaciones y áreas de difícil acceso. Ofrece una <strong>fuerza de impacto de 13 kN</strong> y un sistema de operación que facilita la compactación uniforme del terreno.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Ideal para trabajos de preparación de superficies y estabilización de suelos en proyectos de construcción y obra civil.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Compactación de zanjas y excavaciones.</li>
+                    <li>Preparación de terrenos para cimentaciones.</li>
+                    <li>Compactación de rellenos.</li>
+                    <li>Trabajos de pavimentación.</li>
+                    <li>Compactación de suelos cohesivos y semicohesivos.</li>
+                    <li>Preparación de superficies para banquetas y construcción.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Ventajas</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Motor Honda de 6.5 HP.</li>
+                    <li>Alto rendimiento de compactación.</li>
+                    <li>Fuerza de impacto de 13 kN.</li>
+                    <li>Diseño compacto para áreas de difícil acceso.</li>
+                    <li>Operación mediante combustible a gasolina.</li>
+                    <li>Adecuada para trabajos de construcción y obra civil.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'ADIR'],
+                          ['Modelo', '9179'],
+                          ['Tipo de equipo', 'Bailarina compactadora'],
+                          ['Tipo de motor', 'Honda'],
+                          ['Combustible', 'Gasolina'],
+                          ['Potencia del motor', '6.5 HP'],
+                          ['Velocidad del motor', '3,600 RPM'],
+                          ['Fuerza de impacto', '13 kN'],
+                          ['Impactos por minuto', '450–680'],
+                          ['Altura de impacto', '40–70 mm'],
+                          ['Velocidad de avance', '9–12 m/min'],
+                          ['Dimensiones de zapata', '330 × 300 mm'],
+                          ['Rendimiento', '200 m²/h'],
+                          ['Capacidad del tanque', '2.2 litros'],
+                          ['Tipo de aceite', 'SAE 15W-40'],
+                          ['Peso sin tara', '82 kg'],
+                          ['Peso con tara', '96 kg'],
+                          ['Largo', '82 cm'],
+                          ['Ancho', '60 cm'],
+                          ['Alto', '120 cm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
                           </tr>
                         ))}
                       </tbody>
