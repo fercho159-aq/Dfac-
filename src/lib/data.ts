@@ -1,11 +1,13 @@
 
 import type { LucideIcon } from 'lucide-react';
-import { Wrench, Scaling, HardHat, DraftingCompass, Package, Layers, ShieldBan, CircleSlash, Shield, Beaker, SprayCan, FlaskConical, Cog, Vibrate, Cable, ArrowDownUp, Power, RotateCw, CheckSquare } from 'lucide-react';
+import { Wrench, Scaling, HardHat, DraftingCompass, Package, Layers, ShieldBan, CircleSlash, Shield, Beaker, SprayCan, FlaskConical, Cog, Vibrate, Cable, ArrowDownUp, Power, RotateCw, CheckSquare, Lightbulb } from 'lucide-react';
 
 export interface Category {
   id: string;
   name: string;
   icon: LucideIcon;
+  /** Otros nombres de categoría en products.json que también entran en este filtro */
+  aliases?: string[];
   children?: Category[];
 }
 
@@ -55,7 +57,7 @@ export interface Product {
 }
 
 export const categories: Category[] = [
-  { id: 'accesorios', name: 'Accesorios', icon: DraftingCompass },
+  { id: 'accesorios', name: 'Accesorios', icon: DraftingCompass, aliases: ['Accesorios para cimbra'] },
   { id: 'andamios', name: 'Andamios', icon: HardHat },
   { id: 'anclajes', name: 'Anclajes', icon: Wrench },
   { id: 'apuntalamiento', name: 'Apuntalamiento', icon: Scaling },
@@ -67,6 +69,8 @@ export const categories: Category[] = [
     children: [
         { id: 'bailarina', name: 'Bailarina', icon: ArrowDownUp },
         { id: 'chicote', name: 'Chicote', icon: Cable },
+        { id: 'iluminacion', name: 'Iluminación', icon: Lightbulb },
+        { id: 'maquinaria-ligera', name: 'Maquinaria ligera', icon: Cog },
         { id: 'motor', name: 'Motor', icon: Power },
         { id: 'revolvedora', name: 'Revolvedora', icon: RotateCw },
         { id: 'vibradores', name: 'Vibradores', icon: Vibrate },
@@ -81,6 +85,7 @@ export const categories: Category[] = [
         { id: 'cintillas-de-respaldo', name: 'Cintillas de respaldo para sello de juntas', icon: CircleSlash },
         { id: 'endurecedores-para-pisos', name: 'Endurecedores para pisos', icon: Shield },
         { id: 'epoxicos', name: 'Epóxicos', icon: Beaker },
+        { id: 'espuma-formadora-de-juntas', name: 'Espuma formadora de juntas de construcción', icon: Layers },
         { id: 'estabilizadores-de-volumen', name: 'Estabilizadores de volumen', icon: Beaker },
         { id: 'impermeabilizantes-acrilicos', name: 'Impermeabilizantes acrílicos', icon: Shield },
         { id: 'impermeabilizantes-asfalticos', name: 'Impermeabilizantes asfálticos', icon: Shield },

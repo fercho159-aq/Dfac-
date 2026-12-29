@@ -95,7 +95,8 @@ export default function ProductsClient() {
       } else if (category) {
         // It's a child or standalone category
         const normalizedCategoryName = category.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-        const categoryMatch = product.category.toLowerCase() === normalizedCategoryName;
+        const names = [normalizedCategoryName, ...(category.aliases ?? []).map(alias => alias.toLowerCase())];
+        const categoryMatch = names.includes(product.category.toLowerCase());
         return categoryMatch && searchMatch;
       }
 
