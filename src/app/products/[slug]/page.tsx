@@ -256,6 +256,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'polipasto-umacon-pu-500k': [
     '/archivos/fichas-tecnicas/ficha-polipasto-umacon-pu-500k-cdmx.pdf',
   ],
+  'bacha-para-concreto-felsa': [
+    '/archivos/fichas-tecnicas/ficha-bacha-para-concreto-felsa-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3738,6 +3741,61 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
                             <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'bacha-para-concreto-felsa' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>bacha para concreto FELSA</strong> es un equipo diseñado para el <strong>transporte y elevación de concreto y materiales de construcción</strong> en obra. Su estructura resistente, sistema de <strong>descarga tipo almeja</strong> y <strong>punto de elevación abatible</strong> permiten realizar maniobras de traslado y vaciado de materiales de manera práctica y controlada.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Está disponible en tres capacidades: <strong>573.41, 764.55 y 1,146.83 litros</strong>, adaptándose a diferentes necesidades de trabajo en proyectos de construcción. Es ideal para colados, cimentaciones y elevación de materiales mediante <strong>grúa torre</strong>.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones principales</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Elevación y transporte de concreto.</li>
+                    <li>Movimiento de grava y arena.</li>
+                    <li>Transporte de tabique y materiales de construcción.</li>
+                    <li>Manejo de desperdicio y escombro.</li>
+                    <li>Trabajos de colado y vaciado en diferentes niveles de obra.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Modelos disponibles</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li><strong>FELSA FB-750:</strong> capacidad de ¾ de yarda cúbica. Cuenta con compuerta de descarga tipo almeja, punto de elevación abatible y charola lateral desmontable.</li>
+                    <li><strong>FELSA FB-1000:</strong> capacidad de 1 yarda cúbica. Su estructura resistente y sistema de descarga facilitan el suministro de concreto en diferentes áreas de trabajo.</li>
+                    <li><strong>FELSA FB-1500:</strong> capacidad de 1½ yardas cúbicas, para trabajos que requieren movilizar mayores volúmenes de material. Incorpora compuerta tipo almeja, punto de elevación abatible y accesorios para descarga lateral y dirigida.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Tabla comparativa de modelos</h3>
+                  <div className="overflow-x-auto rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <thead>
+                        <tr className="bg-slate-100 border-b border-slate-200">
+                          <th className="p-3 text-left font-semibold text-slate-700">Especificación</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">FB-750</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">FB-1000</th>
+                          <th className="p-3 text-left font-semibold text-slate-700">FB-1500</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {[
+                          ['Marca', 'FELSA', 'FELSA', 'FELSA'],
+                          ['Capacidad', '¾ yd³', '1 yd³', '1½ yd³'],
+                          ['Capacidad en litros', '573.41 L', '764.55 L', '1,146.83 L'],
+                          ['Diámetro', '118 cm', '118 cm', '118 cm'],
+                          ['Altura', '137 cm', '153 cm', '205 cm'],
+                          ['Peso en seco aprox.', '250 kg', '350 kg', '400 kg'],
+                          ['Descarga', 'Vertical y lateral', 'Vertical y lateral', 'Vertical, lateral y trompa de elefante'],
+                          ['Fabricación', 'México', 'México', 'México'],
+                        ].map(([label, fb750, fb1000, fb1500], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800 align-top">{fb750}</td>
+                            <td className="p-3 text-slate-800 align-top">{fb1000}</td>
+                            <td className="p-3 text-slate-800 align-top">{fb1500}</td>
                           </tr>
                         ))}
                       </tbody>
