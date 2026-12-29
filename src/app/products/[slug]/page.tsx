@@ -452,7 +452,7 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                     ))
                   ) : (
                     <CarouselItem>
-                      <div className="aspect-square relative w-full overflow-hidden rounded-lg border">
+                      <div className="aspect-square relative w-full overflow-hidden rounded-lg border bg-white">
                         <Image
                           src={product.image || 'https://placehold.co/600x600.png'}
                           alt={product.name}

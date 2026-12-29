@@ -29,7 +29,7 @@ export function ZoomableImage({ src, alt }: { src: string; alt: string }) {
   return (
     <div
       ref={containerRef}
-      className="aspect-square relative w-full overflow-hidden rounded-lg border cursor-crosshair"
+      className="aspect-square relative w-full overflow-hidden rounded-lg border bg-white cursor-crosshair"
       onMouseEnter={() => setShowZoom(true)}
       onMouseLeave={() => setShowZoom(false)}
       onMouseMove={handleMouseMove}
