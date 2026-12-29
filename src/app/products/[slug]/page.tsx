@@ -268,6 +268,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'bailarina-compactadora-husqvarna-lt-6005': [
     '/archivos/fichas-tecnicas/ficha-bailarina-compactadora-husqvarna-lt-6005-cdmx.pdf',
   ],
+  'rodillo-vibratorio-sencillo-cipsa-pr8ha': [
+    '/archivos/fichas-tecnicas/ficha-rodillo-vibratorio-sencillo-cipsa-pr8ha-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3969,6 +3972,66 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           ['Largo', '726 mm'],
                           ['Ancho', '345 mm'],
                           ['Alto', '1,084 mm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'rodillo-vibratorio-sencillo-cipsa-pr8ha' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    El <strong>rodillo vibratorio sencillo CIPSA PR8HA</strong> está diseñado para ofrecer una <strong>compactación eficiente y uniforme</strong> en trabajos de bacheo, pavimentación, caminos y estacionamientos. Su sistema de vibración y rodillo liso permite compactar <strong>bases granulares, suelos cohesivos y superficies asfálticas</strong>.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Cuenta con <strong>transmisión hidrostática</strong>, sistema de riego de agua, manubrio ajustable con aislamiento contra vibraciones y raspadores de limpieza, proporcionando un manejo práctico, mayor control y un excelente desempeño en obra.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Características principales</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li><strong>Sistema de riego de agua:</strong> ayuda a evitar que el asfalto se adhiera al rodillo durante la compactación.</li>
+                    <li><strong>Transmisión hidrostática:</strong> permite controlar el desplazamiento del equipo.</li>
+                    <li><strong>Manubrio ajustable:</strong> cuenta con aislamiento para reducir las vibraciones transmitidas al operador.</li>
+                    <li><strong>Raspadores de limpieza:</strong> ayudan a mantener limpia la superficie del rodillo.</li>
+                    <li><strong>Embrague mecánico:</strong> proporciona un sistema de accionamiento durable.</li>
+                    <li><strong>Rodillo de apoyo:</strong> facilita las maniobras y el manejo.</li>
+                    <li><strong>Ganchos de transporte:</strong> permiten facilitar su traslado.</li>
+                    <li><strong>Botón de paro de emergencia:</strong> contribuye a la seguridad durante la operación.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Trabajos de bacheo y pavimentación.</li>
+                    <li>Caminos y estacionamientos.</li>
+                    <li>Compactación de bases granulares, suelos cohesivos y superficies asfálticas.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'CIPSA'],
+                          ['Modelo', 'PR8HA'],
+                          ['Tipo', 'Rodillo vibratorio sencillo'],
+                          ['Tipo de rodillo', 'Sencillo y liso'],
+                          ['Combustible', 'Gasolina'],
+                          ['Sistema de arranque', 'Retráctil / eléctrico y retráctil'],
+                          ['Motores con arranque retráctil', 'Honda GX270H de 9 HP, Honda GX390 de 13 HP, MPower de 9 y 13 HP, Kohler de 9.5 HP'],
+                          ['Motor con arranque eléctrico y retráctil', 'Honda GX340 de 11 HP'],
+                          ['Peso de operación', '524 kg'],
+                          ['Transmisión', 'Hidrostática'],
+                          ['Fuerza centrífuga', '1,730 kg'],
+                          ['Fuerza lineal dinámica', '21 kg/cm'],
+                          ['Amplitud', '0.50 mm'],
+                          ['Frecuencia de vibración', '4,400 VPM'],
+                          ['Velocidad de avance', '0–67 m/min'],
+                          ['Pendiente máxima', '25°'],
+                          ['Ancho de rodillo', '740 mm'],
+                          ['Diámetro del rodillo', '580 mm'],
+                          ['Ancho del equipo', '881 mm'],
+                          ['Tanque de agua', '26 litros'],
                         ].map(([label, value], i) => (
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
