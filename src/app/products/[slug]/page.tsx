@@ -253,6 +253,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'regla-vibratoria-modular-6mts': [
     '/archivos/fichas-tecnicas/ficha-regla-vibratoria-modular-6mts-cdmx.pdf',
   ],
+  'polipasto-umacon-pu-500k': [
+    '/archivos/fichas-tecnicas/ficha-polipasto-umacon-pu-500k-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -438,7 +441,7 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
           </div>
           <div className="grid md:grid-cols-2 gap-12 items-start">
             {/* Image Gallery */}
-            <div className="space-y-4">
+            <div className="min-w-0 space-y-4">
               <Carousel className="w-full">
                 <CarouselContent>
                   {product.images && product.images.length > 0 ? (
@@ -830,7 +833,7 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
             </div>
 
             {/* Product Info */}
-            <div>
+            <div className="min-w-0">
               <Badge variant="secondary">{product.category}</Badge>
               <h1 className="text-3xl md:text-4xl font-bold my-2">{product.name}</h1>
               <p className="text-3xl font-bold text-primary mb-4">
@@ -3682,6 +3685,63 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                         </tbody>
                       </table>
                     </div>
+                  </div>
+                </div>
+              ) : product.slug === 'polipasto-umacon-pu-500k' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    El <strong>polipasto UMACON PU-500K</strong> es un equipo de elevación diseñado para facilitar el <strong>movimiento vertical de materiales en obras de construcción</strong>. Cuenta con una capacidad de carga de hasta <strong>500 kg</strong>, motor eléctrico de <strong>3 HP</strong> y cable de acero de <strong>60 metros</strong>.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>sistema autofrenante</strong> proporciona mayor seguridad durante la operación, bloqueando el equipo ante interrupciones del suministro eléctrico. Es una solución práctica y resistente para trabajos profesionales de carga y descarga de materiales.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Características principales</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Capacidad de elevación de hasta 500 kg.</li>
+                    <li>Motor eléctrico de 3 HP.</li>
+                    <li>Cable de acero de 60 metros.</li>
+                    <li>Sistema de frenado automático.</li>
+                    <li>Estructura de soporte tipo trípode.</li>
+                    <li>Giro de 360°.</li>
+                    <li>Diseñado para trabajos de construcción y elevación de materiales.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Elevación de materiales de construcción.</li>
+                    <li>Obras civiles y edificaciones.</li>
+                    <li>Trabajos de remodelación.</li>
+                    <li>Movimiento vertical de herramientas y suministros.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'UMACON'],
+                          ['Modelo', 'PU-500K / PU-500K/60'],
+                          ['Tipo', 'Polipasto eléctrico tipo pluma'],
+                          ['Capacidad máxima', '500 kg'],
+                          ['Potencia del motor', '3 HP'],
+                          ['Voltaje', '220 V'],
+                          ['Alimentación', 'Trifásica'],
+                          ['Frecuencia', '60 Hz'],
+                          ['Amperaje', '18–20 A'],
+                          ['Longitud del cable', '60 m'],
+                          ['Diámetro del cable', '6 mm (1/4")'],
+                          ['Carga de ruptura del cable', '2,680 kg'],
+                          ['Velocidad de elevación', '20 m/min'],
+                          ['Ángulo de giro', '360°'],
+                          ['Base de instalación', 'Trípode de acero'],
+                          ['Dimensiones de trabajo', '140 × 290 × 210 cm'],
+                          ['Peso aproximado', '150 kg'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
                   </div>
                 </div>
               ) : (
