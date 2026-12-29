@@ -262,6 +262,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'bailarina': [
     '/archivos/fichas-tecnicas/ficha-bailarina-compactadora-adir-9179-cdmx.pdf',
   ],
+  'bailarina-compactadora-oakland-ah-gx160': [
+    '/archivos/fichas-tecnicas/ficha-bailarina-compactadora-oakland-ah-gx160-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3859,6 +3862,56 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           ['Largo', '82 cm'],
                           ['Ancho', '60 cm'],
                           ['Alto', '120 cm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'bailarina-compactadora-oakland-ah-gx160' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>bailarina compactadora OAKLAND AH-GX160</strong> es un equipo diseñado para la <strong>compactación de suelos</strong> mediante un sistema de impacto vertical. Incorpora un <strong>motor Honda GX160 de gasolina con potencia de 5.5 HP</strong>, que proporciona un funcionamiento eficiente para trabajos de compactación en terrenos cohesivos y semicohesivos.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>diseño compacto</strong> facilita la operación en espacios reducidos, zanjas, excavaciones y áreas de difícil acceso. Cuenta con una <strong>fuerza de impacto de 12 kN</strong> y una <strong>zapata de compactación de 330 × 290 mm</strong>, ideal para trabajos de preparación de terrenos, rellenos y construcción de caminos.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Características principales</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Motor Honda GX160 a gasolina, 4 tiempos, de 5.5 HP.</li>
+                    <li>Fuerza de impacto de 12 kN.</li>
+                    <li>De 640 a 680 impactos por minuto.</li>
+                    <li>Zapata de compactación de 330 × 290 mm.</li>
+                    <li>Diseño compacto para espacios reducidos y áreas de difícil acceso.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Compactación de terrenos cohesivos y semicohesivos.</li>
+                    <li>Trabajos en zanjas y excavaciones.</li>
+                    <li>Preparación de terrenos y rellenos.</li>
+                    <li>Construcción de caminos.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca comercial', 'OAKLAND'],
+                          ['Modelo', 'AH-GX160'],
+                          ['Tipo de equipo', 'Bailarina compactadora'],
+                          ['Motor', 'Honda GX160'],
+                          ['Tipo de motor', 'Gasolina, 4 tiempos'],
+                          ['Potencia', '5.5 HP'],
+                          ['Velocidad del motor', '3,600 RPM'],
+                          ['Fuerza de impacto', '12 kN'],
+                          ['Impactos por minuto', '640–680'],
+                          ['Altura de impacto', '40–75 mm'],
+                          ['Velocidad de avance', '9–12 m/min'],
+                          ['Dimensiones de zapata', '330 × 290 mm'],
                         ].map(([label, value], i) => (
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
