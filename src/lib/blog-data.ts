@@ -20,6 +20,111 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "errores-al-colocar-puntales-metalicos-losa",
+    title: "7 errores que debes evitar al colocar puntales metálicos en una losa",
+    excerpt: "Terrenos blandos, puntales mal seleccionados, piezas dañadas o retiros anticipados son fallas que comprometen una losa. Repasamos los errores más comunes en el apuntalamiento y las medidas para evitarlos antes y durante el colado.",
+    image: "/Image/portada-errores-al-colocar-puntales-metalicos-losa.png",
+    category: "Apuntalamiento",
+    location: "México",
+    author: "Equipo DFAC",
+    date: "2026-12-27",
+    readTime: "4 min",
+    content: [
+      {
+        heading: "Introducción",
+        paragraphs: [
+          "El apuntalamiento es una de las etapas más importantes durante la construcción de una losa, ya que permite sostener temporalmente la cimbra y las cargas que se generan durante el colado y el proceso de endurecimiento del concreto.",
+          "Sin embargo, una instalación incorrecta puede ocasionar hundimientos, deformaciones, fisuras e incluso accidentes en la obra. Por eso, antes de comenzar cualquier trabajo, es fundamental conocer los errores más frecuentes y cómo prevenirlos.",
+        ],
+      },
+      {
+        heading: "1. Colocar los puntales sobre superficies inestables",
+        paragraphs: [
+          "Uno de los errores más comunes es instalar los puntales sobre terrenos blandos, rellenos sin compactar o superficies irregulares.",
+          "Cuando la base no tiene la resistencia necesaria, el puntal puede hundirse y provocar una distribución desigual de las cargas.",
+          "• Verificar que el terreno esté correctamente compactado.",
+          "• Utilizar superficies firmes y niveladas.",
+          "• Colocar durmientes de madera cuando sea necesario para distribuir las cargas.",
+          "• Evitar utilizar ladrillos, tabiques o materiales improvisados como soporte.",
+        ],
+      },
+      {
+        heading: "2. No considerar las condiciones climáticas",
+        paragraphs: [
+          "La lluvia puede modificar las condiciones del terreno, especialmente cuando existen superficies arcillosas o rellenos recientes.",
+          "Un suelo que parecía firme puede perder estabilidad después de una tormenta, comprometiendo el apoyo de los puntales.",
+          "Revisar las condiciones del terreno antes de iniciar el colado, evitar acumulaciones de agua y comprobar nuevamente que todos los apoyos permanezcan firmes después de las lluvias.",
+        ],
+      },
+      {
+        heading: "3. Elegir puntales con una altura inadecuada",
+        paragraphs: [
+          "Seleccionar un puntal únicamente por su apariencia o disponibilidad puede generar problemas durante el montaje.",
+          "Un puntal demasiado corto puede requerir extensiones improvisadas, mientras que uno demasiado extendido puede perder capacidad de carga.",
+          "Medir correctamente la distancia entre la superficie de apoyo y la parte inferior de la estructura de cimbra. Después, seleccionar el modelo que corresponda a esa altura de trabajo.",
+          "Existen diferentes modelos de puntales metálicos, por lo que es importante revisar sus rangos de extensión y especificaciones técnicas antes de utilizarlos.",
+        ],
+      },
+      {
+        heading: "4. Utilizar puntales sin platos base o con piezas dañadas",
+        paragraphs: [
+          "El plato base permite distribuir la carga y proporcionar un apoyo adecuado. Cuando falta, está deformado o presenta daños, el puntal puede trabajar de manera incorrecta.",
+          "También es importante revisar que los tubos no tengan abolladuras y que las soldaduras se encuentren en buenas condiciones.",
+          "Inspeccionar cada pieza antes de instalarla y retirar de servicio cualquier puntal que presente daños estructurales. El plato debe quedar correctamente apoyado y centrado.",
+        ],
+      },
+      {
+        heading: "5. No considerar la capacidad de carga del puntal",
+        paragraphs: [
+          "Un error importante es pensar que todos los puntales soportan la misma cantidad de peso sin importar cuánto estén extendidos.",
+          "La capacidad de carga puede disminuir conforme aumenta la altura de trabajo, debido al riesgo de pandeo o flexión lateral.",
+          "Por ejemplo, de acuerdo con la ficha técnica del modelo de 1.80 a 3.00 metros mencionado en el artículo de referencia, su capacidad indicada cambia de 2,639 kg en posición cerrada a 1,020 kg cuando trabaja a 3 metros.",
+          "Consultar siempre las tablas de capacidad de carga del fabricante, considerar la altura real de instalación y realizar los cálculos correspondientes al espesor de la losa y las cargas previstas.",
+          "La distribución definitiva de los puntales debe ser validada por el responsable estructural.",
+        ],
+      },
+      {
+        heading: "6. Instalar puntales inclinados o utilizar accesorios improvisados",
+        paragraphs: [
+          "Los puntales deben colocarse correctamente alineados y con sus componentes originales.",
+          "Cuando se instalan inclinados, la carga deja de distribuirse de manera adecuada. Asimismo, sustituir los pasadores originales por alambres, varillas u otros elementos improvisados puede comprometer la seguridad del sistema.",
+          "• Verificar la verticalidad en dos direcciones.",
+          "• Mantener centrado el cabezal respecto a la madrina.",
+          "• Utilizar los pasadores originales.",
+          "• Incorporar los elementos de arriostramiento que indique el proyecto.",
+        ],
+      },
+      {
+        heading: "7. Retirar los puntales antes de que el concreto esté listo",
+        paragraphs: [
+          "Que el concreto tenga una apariencia endurecida no significa que haya alcanzado la resistencia necesaria para soportar las cargas de la construcción.",
+          "Retirar los puntales antes de tiempo puede ocasionar deformaciones, fisuras y fallas estructurales.",
+          "Respetar los tiempos y condiciones establecidos por el responsable estructural. El retiro debe realizarse de manera gradual y considerando la resistencia alcanzada por el concreto, las dimensiones de la losa y las cargas que recibirá.",
+        ],
+      },
+      {
+        heading: "Recomendaciones antes de realizar el colado",
+        paragraphs: [
+          "Antes de comenzar, es recomendable realizar una última inspección de todo el sistema de apuntalamiento:",
+          "• Comprobar que el terreno sea firme y estable.",
+          "• Verificar que los puntales correspondan a la altura requerida.",
+          "• Revisar platos base, tubos, soldaduras y pasadores.",
+          "• Confirmar que todos los elementos estén correctamente alineados.",
+          "• Revisar la distribución de cargas y los refuerzos necesarios.",
+          "• Designar personal para supervisar el sistema durante el colado desde una zona segura.",
+        ],
+      },
+      {
+        heading: "Conclusión",
+        paragraphs: [
+          "Un buen sistema de apuntalamiento no depende únicamente de utilizar puntales metálicos, sino de seleccionar el equipo adecuado, instalarlo correctamente y respetar las especificaciones técnicas de cada elemento.",
+          "Evitar estos errores permite trabajar con mayor seguridad, reducir riesgos durante el colado y mejorar el control de cada etapa de construcción.",
+          "Recuerda: antes de iniciar cualquier proyecto, revisa las condiciones de tu obra y asegúrate de contar con los accesorios y sistemas de soporte adecuados.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "vibrador-para-concreto-a-gasolina-cipsa",
     title: "Vibrador para concreto a gasolina CIPSA: potencia y eficiencia para la compactación de concreto",
     excerpt: "Compactar correctamente el concreto fresco marca la diferencia en la resistencia y el acabado de una estructura. Te contamos cómo funciona el vibrador a gasolina CIPSA, sus características principales y en qué trabajos de obra puedes utilizarlo.",
