@@ -265,6 +265,9 @@ const FICHAS_TECNICAS: Record<string, string[]> = {
   'bailarina-compactadora-oakland-ah-gx160': [
     '/archivos/fichas-tecnicas/ficha-bailarina-compactadora-oakland-ah-gx160-cdmx.pdf',
   ],
+  'bailarina-compactadora-husqvarna-lt-6005': [
+    '/archivos/fichas-tecnicas/ficha-bailarina-compactadora-husqvarna-lt-6005-cdmx.pdf',
+  ],
 };
 
 const PRODUCT_VIDEOS: Record<string, { src: string; title: string }[]> = {
@@ -3912,6 +3915,60 @@ function ProductDetailsClient({ product, relatedProducts, searchParams }: { prod
                           ['Altura de impacto', '40–75 mm'],
                           ['Velocidad de avance', '9–12 m/min'],
                           ['Dimensiones de zapata', '330 × 290 mm'],
+                        ].map(([label, value], i) => (
+                          <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                            <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
+                            <td className="p-3 text-slate-800">{value}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : product.slug === 'bailarina-compactadora-husqvarna-lt-6005' ? (
+                <div className="product-description font-sans">
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    La <strong>bailarina compactadora Husqvarna LT 6005</strong> está diseñada para ofrecer una <strong>compactación eficiente y uniforme</strong> en terrenos granulares y cohesivos, como grava, arena, arcilla y suelos húmedos. Equipada con un <strong>motor Honda GXR120 de alto rendimiento</strong>, proporciona una excelente fuerza de impacto y maniobrabilidad, siendo ideal para trabajos en zanjas, excavaciones y espacios reducidos.
+                  </p>
+                  <p className="text-sm md:text-base text-slate-800 mb-4">
+                    Su <strong>diseño ergonómico</strong> facilita la operación y el mantenimiento, convirtiéndola en una solución confiable para proyectos de construcción.
+                  </p>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Beneficios</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Compactación eficiente en espacios reducidos.</li>
+                    <li>Motor Honda de reconocida confiabilidad.</li>
+                    <li>Excelente maniobrabilidad y control.</li>
+                    <li>Diseño compacto y resistente.</li>
+                    <li>Fácil mantenimiento y operación.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Aplicaciones</h3>
+                  <ul className="list-disc pl-5 text-sm md:text-base text-slate-800 mb-4 space-y-1">
+                    <li>Compactación de grava, arena, arcilla y suelos húmedos.</li>
+                    <li>Trabajos en zanjas y excavaciones.</li>
+                    <li>Espacios angostos, por ejemplo junto a pilares y tuberías.</li>
+                  </ul>
+                  <h3 className="text-base font-bold text-slate-900 mt-6 mb-3">Especificaciones técnicas</h3>
+                  <div className="overflow-hidden rounded-xl border shadow-sm">
+                    <table className="w-full text-sm">
+                      <tbody>
+                        {[
+                          ['Marca', 'Husqvarna'],
+                          ['Modelo', 'LT 6005'],
+                          ['Tipo de equipo', 'Bailarina compactadora / Pisón'],
+                          ['Motor', 'Honda GXR120'],
+                          ['Tipo de motor', 'Gasolina, 4 tiempos'],
+                          ['Potencia publicada', '2.7 kW'],
+                          ['Potencia aproximada', '3.6 HP'],
+                          ['Sistema de arranque', 'Manual'],
+                          ['Ancho de zapata', '280 mm (11")'],
+                          ['Largo de zapata', '330 mm'],
+                          ['Peso', '69 kg'],
+                          ['Velocidad de trabajo', '16.5 m/min'],
+                          ['Frecuencia de vibración', '11.9 Hz (714 rpm)'],
+                          ['Capacidad del tanque', '3 litros'],
+                          ['Largo', '726 mm'],
+                          ['Ancho', '345 mm'],
+                          ['Alto', '1,084 mm'],
                         ].map(([label, value], i) => (
                           <tr key={label} className={`border-b border-slate-200 ${i % 2 === 1 ? 'bg-slate-50' : ''}`}>
                             <td className="p-3 font-medium text-slate-700 align-top">{label}</td>
